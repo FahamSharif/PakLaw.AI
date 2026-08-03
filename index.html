@@ -1,0 +1,309 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PakLaw.AI — Pakistani Law Made Simple</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="logo">
+            ⚖️ <span>PakLaw</span><strong>.AI</strong>
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#assistant">AI Assistant</a>
+            <a href="#guides">Legal Guides</a>
+            <a href="#laws">Laws</a>
+            <a href="#about">About</a>
+        </div>
+
+        <button class="login-btn">Login</button>
+
+    </nav>
+
+
+    <!-- Hero -->
+    <main id="home">
+
+        <section class="hero">
+
+            <div class="badge">
+                ⚖️ AI FOR PAKISTANI LAW
+            </div>
+
+            <h1>
+                Understand Pakistani Law.
+                <span>Simply.</span>
+            </h1>
+
+            <p>
+                Ask questions about Pakistani law in simple English or Urdu.
+                Get clear explanations and discover the relevant legal sources.
+            </p>
+
+            <div class="hero-buttons">
+                <button class="primary-btn" onclick="openAssistant()">
+                    Ask PakLaw AI →
+                </button>
+
+                <a href="#guides" class="secondary-btn">
+                    Explore Legal Guides
+                </a>
+            </div>
+
+            <div class="trust">
+                🔒 Educational information &nbsp; • &nbsp;
+                📚 Source-based answers &nbsp; • &nbsp;
+                🇵🇰 Pakistan focused
+            </div>
+
+        </section>
+
+
+        <!-- AI Assistant Preview -->
+        <section id="assistant" class="assistant-section">
+
+            <div class="section-label">AI LEGAL ASSISTANT</div>
+
+            <h2>Have a legal question?</h2>
+
+            <p class="section-description">
+                Describe your situation naturally. You don't need to know
+                legal section numbers.
+            </p>
+
+            <div class="chat-box">
+
+                <div class="chat-header">
+                    <span>⚖️ PakLaw AI</span>
+                    <span class="online">● Online</span>
+                </div>
+
+                <div class="chat-message">
+                    <div class="ai-avatar">⚖️</div>
+
+                    <div>
+                        <strong>PakLaw AI</strong>
+                        <p>
+                            Hello! Ask me about Pakistani law.
+                            For example: "What should I do if someone refuses
+                            to return my money?"
+                        </p>
+                    </div>
+                </div>
+
+                <div class="question-box">
+
+                    <input
+                        type="text"
+                        id="legalQuestion"
+                        placeholder="Ask a legal question..."
+                    >
+
+                    <button onclick="askQuestion()">
+                        Ask →
+                    </button>
+
+                </div>
+
+                <div id="answer"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Legal Guides -->
+        <section id="guides" class="guides-section">
+
+            <div class="section-label">EVERYDAY LEGAL GUIDES</div>
+
+            <h2>Don't know what to ask?</h2>
+
+            <p class="section-description">
+                Start with a common legal situation and learn what your
+                rights and possible next steps may be.
+            </p>
+
+            <div class="guide-grid">
+
+                <div class="guide-card">
+                    <div class="guide-icon">🚓</div>
+                    <h3>Police & FIR</h3>
+                    <p>Learn about FIRs, arrests, police powers and citizen rights.</p>
+                    <a href="#">Explore Guide →</a>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-icon">🚗</div>
+                    <h3>Traffic Laws</h3>
+                    <p>Understand licences, challans, accidents and traffic rules.</p>
+                    <a href="#">Explore Guide →</a>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-icon">🏠</div>
+                    <h3>Property</h3>
+                    <p>Learn about property transactions, documents and disputes.</p>
+                    <a href="#">Explore Guide →</a>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-icon">👨‍👩‍👧</div>
+                    <h3>Family Law</h3>
+                    <p>Explore marriage, divorce, custody and inheritance topics.</p>
+                    <a href="#">Explore Guide →</a>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-icon">💼</div>
+                    <h3>Employment</h3>
+                    <p>Learn about workplace rights, wages and employment issues.</p>
+                    <a href="#">Explore Guide →</a>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-icon">🌐</div>
+                    <h3>Cybercrime</h3>
+                    <p>Learn about online fraud, harassment and cybercrime laws.</p>
+                    <a href="#">Explore Guide →</a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Laws -->
+        <section id="laws" class="laws-section">
+
+            <div class="section-label">LEGAL LIBRARY</div>
+
+            <h2>Explore Pakistani Law</h2>
+
+            <div class="law-list">
+
+                <div class="law-item">
+                    <span>📜</span>
+                    <div>
+                        <h3>Constitution of Pakistan</h3>
+                        <p>The supreme law of the country.</p>
+                    </div>
+                    <span>→</span>
+                </div>
+
+                <div class="law-item">
+                    <span>⚖️</span>
+                    <div>
+                        <h3>Pakistan Penal Code (PPC)</h3>
+                        <p>Criminal offences and punishments.</p>
+                    </div>
+                    <span>→</span>
+                </div>
+
+                <div class="law-item">
+                    <span>📘</span>
+                    <div>
+                        <h3>Code of Criminal Procedure</h3>
+                        <p>Rules and procedures relating to criminal cases.</p>
+                    </div>
+                    <span>→</span>
+                </div>
+
+                <div class="law-item">
+                    <span>📕</span>
+                    <div>
+                        <h3>Qanun-e-Shahadat</h3>
+                        <p>Rules relating to evidence.</p>
+                    </div>
+                    <span>→</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- About -->
+        <section id="about" class="about-section">
+
+            <div class="about-content">
+
+                <div class="section-label">WHY PAKLAW.AI?</div>
+
+                <h2>Law shouldn't be difficult to understand.</h2>
+
+                <p>
+                    PakLaw.AI aims to make Pakistani legal information easier
+                    for ordinary people, students and professionals to explore.
+                </p>
+
+                <div class="features">
+
+                    <div>
+                        <strong>🤖 AI Powered</strong>
+                        <p>Ask questions naturally.</p>
+                    </div>
+
+                    <div>
+                        <strong>📚 Source Based</strong>
+                        <p>Connect answers to legal sources.</p>
+                    </div>
+
+                    <div>
+                        <strong>🇵🇰 Pakistan Focused</strong>
+                        <p>Built around Pakistani law.</p>
+                    </div>
+
+                    <div>
+                        <strong>🌐 Bilingual</strong>
+                        <p>English and Urdu support.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="logo">
+            ⚖️ PakLaw<strong>.AI</strong>
+        </div>
+
+        <p>
+            Understanding Pakistani Law Made Simple.
+        </p>
+
+        <small>
+            ⚠️ PakLaw.AI provides educational information and is not a substitute
+            for advice from a qualified legal professional.
+        </small>
+
+        <p class="copyright">
+            © 2026 PakLaw.AI. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
